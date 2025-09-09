@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>thando's playlist generator</title>
+    <link rel="stylesheet" href="maingenerator.css">
+    <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>thando's playlist generator</h1>
+    <div id="form">
+        <label for="mood">how you feelin'??</label>
+        <select id="mood">
+            <option value="blackandwhite">black & white</option>
+            <option value="outerworldly">outer worldly.??</option>
+            <option value="chill">chill</option>
+            <option value="inlove">i'm in love.!!</option>
+            <option value="random">idk, gimme something random</option>
+        </select>
+        <br>
+
+    <button id="generate-playlist" onclick="generatePlaylist()">generate playlist</button>
+    </div>
+
+    <p id="playlist">HERE IS YOUR PLAYLIST:</p>
+
+    <script src="maingenerator.js"></script>
+</body>
+</html>
